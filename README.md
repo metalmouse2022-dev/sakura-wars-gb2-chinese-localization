@@ -2,6 +2,8 @@
 
 **简体中文** | [English](README.en.md)
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 《樱花大战 GB2：雷霆作战》（GBC）汉化工程，包含翻译底稿、文本提取/注入工具、字库与 UI 逆向记录，以及后续维护者的构建和验证说明。
 
 【GBC《樱花大战GB2雷霆行动》汉化版 发布】 https://www.bilibili.com/video/BV17Vnj6cEA4/?share_source=copy_web&vd_source=7b1ecc57cdb2b13046184d98c5e68a95
@@ -21,4 +23,4 @@
 
 ## 许可
 
-本仓库尚未声明整体许可证。第三方字体按各自上游许可证处理；游戏 ROM 和游戏原文/译文也不属于可由本项目自行授权的内容。请勿将仓库内容理解为 Sega 或原权利人授权的官方发行。
+本仓库原创工具源码与技术文档采用 [MITNC-1.1（MIT + No Capture License）](LICENSE)（源自 [the-shop/mitnc](https://github.com/the-shop/mitnc)）。第三方字体（如 `fonts/ark-12px/OFL.txt` 的 Ark-Pixel）各自沿用其上游许可证，不受本仓库 `LICENSE` 重新授权；游戏 ROM 和游戏原文/译文也不属于可由本项目自行授权的内容。请勿将仓库内容理解为 Sega 或原权利人授权的官方发行。

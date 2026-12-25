@@ -2,6 +2,8 @@
 
 [简体中文](README.md) | **English**
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 Simplified Chinese ROM localization project for *Sakura Taisen GB2: Thunderbolt Sakusen* (GBC), containing translation drafts, text extraction/injection scripts, font and UI reverse-engineering notes, and build/verification guides for future maintainers.
 
 Release showcase video (Bilibili): https://www.bilibili.com/video/BV17Vnj6cEA4/?share_source=copy_web&vd_source=7b1ecc57cdb2b13046184d98c5e68a95
@@ -24,4 +26,4 @@ The original ROM is **not** distributed in this repository. Because the original
 
 ## License
 
-No umbrella license is declared for this repository. Third-party fonts follow their upstream licenses (e.g., Ark-Pixel under SIL OFL 1.1). Game ROMs and original/translated scripts are not re-licensed by this project and are unrelated to Sega or original rightsholders.
+Original tooling scripts and technical documentation in this repository are licensed under [MITNC-1.1 (MIT + No Capture License)](LICENSE) (from [the-shop/mitnc](https://github.com/the-shop/mitnc)). Third-party fonts follow their upstream licenses (e.g., Ark-Pixel under SIL OFL 1.1 in `fonts/ark-12px/OFL.txt`) and are not relicensed by this repository. Game ROMs and original/translated scripts are not re-licensed by this project and are unrelated to Sega or original rightsholders.
