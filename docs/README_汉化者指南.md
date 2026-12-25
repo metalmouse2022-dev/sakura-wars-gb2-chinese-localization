@@ -1,5 +1,7 @@
 # 《樱花大战 GB2》GBC 简体中文汉化工程指南
 
+**简体中文** | [English](LOCALIZATION_GUIDE.en.md)
+
 > 本指南根据现有工程脚本与 `docs/sakura_taisen_gb2_localization_postmortem.md` 整理。技术地址、覆盖数量和最终 ROM 校验值目前沿用工程复盘中的记录，重新构建并复核后再视为当前发布事实。
 
 ## 项目内容
