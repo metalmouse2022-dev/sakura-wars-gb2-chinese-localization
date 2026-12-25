@@ -3,6 +3,11 @@
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: GBC JP](https://img.shields.io/badge/Platform-Game%20Boy%20Color%20(JP)-EC4899.svg)](#)
+[![Language: zh-Hans](https://img.shields.io/badge/Language-zh--Hans-F472B6.svg)](#)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#)
+
+![sakura-wars-gb2-chinese-localization 架构与技术总览](docs/architecture-overview.svg)
 
 《樱花大战 GB2：雷霆作战》（GBC）汉化工程，包含翻译底稿、文本提取/注入工具、字库与 UI 逆向记录，以及后续维护者的构建和验证说明。
 

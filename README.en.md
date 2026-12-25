@@ -3,6 +3,11 @@
 [简体中文](README.md) | **English**
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: GBC JP](https://img.shields.io/badge/Platform-Game%20Boy%20Color%20(JP)-EC4899.svg)](#)
+[![Language: zh-Hans](https://img.shields.io/badge/Language-zh--Hans-F472B6.svg)](#)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#)
+
+![sakura-wars-gb2-chinese-localization architecture and technical overview](docs/architecture-overview.en.svg)
 
 Simplified Chinese ROM localization project for *Sakura Taisen GB2: Thunderbolt Sakusen* (GBC), containing translation drafts, text extraction/injection scripts, font and UI reverse-engineering notes, and build/verification guides for future maintainers.
 
